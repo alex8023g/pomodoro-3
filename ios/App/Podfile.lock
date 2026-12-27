@@ -1,18 +1,18 @@
 PODS:
-  - Capacitor (7.4.4):
+  - Capacitor (8.7.2):
     - CapacitorCordova
-  - CapacitorApp (7.1.1):
+  - CapacitorApp (8.1.3):
     - Capacitor
-  - CapacitorCordova (7.4.4)
-  - CapacitorHaptics (7.0.2):
+  - CapacitorCordova (8.7.2)
+  - CapacitorHaptics (8.0.3):
     - Capacitor
-  - CapacitorKeyboard (7.0.3):
+  - CapacitorKeyboard (8.0.7):
     - Capacitor
-  - CapacitorLocalNotifications (7.0.4):
+  - CapacitorLocalNotifications (8.3.2):
     - Capacitor
-  - CapacitorPreferences (7.0.3):
+  - CapacitorPreferences (8.0.2):
     - Capacitor
-  - CapacitorStatusBar (7.0.3):
+  - CapacitorStatusBar (8.0.5):
     - Capacitor
 
 DEPENDENCIES:
@@ -44,15 +44,15 @@ EXTERNAL SOURCES:
     :path: "../../node_modules/@capacitor/status-bar"
 
 SPEC CHECKSUMS:
-  Capacitor: 358dd1c3fdd71d969547b17e159fd8a7736cb45f
-  CapacitorApp: 63b237168fc869e758481dba283315a85743ee78
-  CapacitorCordova: bf648a636f3c153f652d312ae145fb508b6ffced
-  CapacitorHaptics: b3fb2869e72c4466e18ce9ccbeb60a3d8723b3d4
-  CapacitorKeyboard: 62f36104f26d53d8b3a2a43f2a69fe714f1777d5
-  CapacitorLocalNotifications: ba2a08bd92887b08f352e6b2db430575cef0cea3
-  CapacitorPreferences: 913eef88272c13eb6445b21e51fe8ef6635412cc
-  CapacitorStatusBar: 0659ddc7b1713764a05831463d215b177a15d054
+  Capacitor: 756f613756c20a647389107138cfcfa797224cb0
+  CapacitorApp: 028b948ac1334d15d330606014253adee91c10b4
+  CapacitorCordova: 2fb63c8d99489b99c7ffd547d8ed2274a3ea47e1
+  CapacitorHaptics: fa3f54ebab701de95f22600c62ce79b55653ca9b
+  CapacitorKeyboard: e8842aa9a4af901f1b8a685e7f6abac029fb5e4c
+  CapacitorLocalNotifications: 9c0f1fc7a2390ddd853d1d3052fe2ae9e6db096b
+  CapacitorPreferences: fdd46aa25600e36c446748a97fed1dddf3c0c10b
+  CapacitorStatusBar: 111816ac592abad38ee462226c04f0956ff133f8
 
-PODFILE CHECKSUM: 8b4a251c2b1f25be47dcad4df920961d7549994f
+PODFILE CHECKSUM: 2de82282a38320f368d42a1db4782d2b0262443d
 
 COCOAPODS: 1.16.2
